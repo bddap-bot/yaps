@@ -10,7 +10,10 @@ kramdown:
   syntax_highlighter: rouge
 
 exclude:
+  - AGENTS.md
   - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
+  - explainers/generate.mjs
+  - explainers/person-checks*.json

@@ -135,7 +135,7 @@ html[data-theme="dark"] {
 }
 
 // Theme toggle button — lives in the header gradient in every mode, so it is
-// styled to read on the (always-colored) header. Reuses cayman's .btn look.
+// styled to read on the (always-colored) header.
 .theme-toggle {
   display: inline-block;
   margin-top: 0.5rem;
@@ -143,16 +143,15 @@ html[data-theme="dark"] {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.92);
   background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.85);
   border-radius: 0.3rem;
   cursor: pointer;
-  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+  transition: color 0.2s, background-color 0.2s;
 
   &:hover,
   &:focus {
     color: #fff;
     background-color: rgba(255, 255, 255, 0.2);
-    border-color: rgba(255, 255, 255, 0.4);
   }
 
   &:focus-visible {
