@@ -9,7 +9,6 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
-# Keep build artefacts and scaffolding out of the published site.
 exclude:
   - README.md
   - Gemfile

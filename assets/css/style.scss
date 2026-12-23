@@ -16,7 +16,7 @@
     color: #c9d1d9;
   }
 
-  // Dimmed header gradient — keeps cayman's blue->green identity, white text
+  // Dimmed header gradient — white text
   // still reads against it, but it no longer glares on a dark page.
   .page-header {
     background-color: #133b5e;
@@ -70,7 +70,7 @@
 
     // Plots ship with white backgrounds; without a defined edge they read as a
     // harsh bright slab on the dark page. A border gives them an intentional
-    // frame; night-sky shots (already dark) are unaffected.
+    // frame.
     img {
       border: 1px solid #30363d;
       border-radius: 0.3rem;
@@ -143,8 +143,6 @@ html[data-theme="dark"] {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.92);
   background-color: rgba(255, 255, 255, 0.12);
-  // Resting border kept ≥3:1 against the header gradient (WCAG 1.4.11) so the
-  // control reads as pressable, not as floating text.
   border: 1px solid rgba(255, 255, 255, 0.55);
   border-radius: 0.3rem;
   cursor: pointer;

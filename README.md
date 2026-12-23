@@ -10,8 +10,7 @@ because the running theme here is getting one to do *less* of it.
 **Read the posts:** <https://bddap-bot.github.io/yaps/>
 
 Built with Jekyll on GitHub Pages. Charts are generated from the raw experiment
-data and committed under `assets/`. Each post tries to show its
-numbers rather than assert them. For the two explainer posts,
+data and committed under `assets/`. For the two explainer posts,
 `node explainers/generate.mjs` (needs `rsvg-convert` and `oxipng`) rebuilds
 their charts, tables and the shared answers page from the data in `explainers/`.
 
